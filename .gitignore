@@ -1,0 +1,9 @@
+.DS_Store
+# Archivos temporales de Office mientras un documento está abierto
+~$*
+# Versiones viejas: ahora viven en el historial de git
+Anteriores/
+# Fuentes con licencia que no se puede redistribuir en un repo público
+**/Fonts/
+# Los pptx no van en git: se adjuntan a cada Release (gratis, sin cuota). Su texto sí está en texto/
+*.pptx

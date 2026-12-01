@@ -22,12 +22,12 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 ## Diapositiva 4
 
 - Observaciones generales:
-- _[imagen]_
 - Son documentos para descarga rápida por lo que su peso debe ser menor a un 1 MB, las imágenes que se encuentren dentro del documento deben ser legibles.
 - Se puede incluir imágenes en formato .png y .jpg, se recomienda no colocar imágenes en vectores.
 - Dimensiones de imágenes (mínimo: 400px y máximo: 648 px de alto x 612 px de ancho).
 - Se solicita que las imágenes que envíen, se nombren sin caracteres especiales como: virgulillas, diéresis, acentos, puntos y/o comas, para evitar errores en los enlaces de los documentos.
 - En la plantilla INDD, en la parte derecha del documento, se encontrarán notas con observaciones generales y puntuales de los elementos integrados.
+- _[imagen]_
 
 ## Diapositiva 5
 
@@ -75,7 +75,6 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 ## Diapositiva 9: Cornisas
 
 - _[imagen]_
-- _[imagen]_
 - Las cornisas incluirán el nombre del curso. Para ello, debemos considerar el número máximo de caracteres permitidos en este espacio.
 - Especificaciones texto dorado:
 - Máximo: 8 palabras
@@ -83,6 +82,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - Nota: La palabra "CURSO" será una constante en las cornisas, que es el texto gris.
 - No se puede utilizar guiones para separar palabras de la cornisa.
 - Cuando el nombre del curso es muy extenso las AP indicarán en el guión el que está acortado únicamente para las cornisas.
+- _[imagen]_
 - _[imagen]_
 
 ## Diapositiva 10
@@ -146,7 +146,32 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 ## Diapositiva 14
 
 - Esquema para los niveles de organización de las fuentes de información
-- _[imagen]_
+- ≫ Bibliografía
+- Básicas
+- ≫ Documento electrónico
+- PDF
+- Cómo citar este documento
+- ≫ Sitio electrónico
+- Fuentes de información
+- Unidad
+- ≫ Bibliografía
+- HTML
+- Cómo citar
+- Complementarias
+- ≫ Documento electrónico
+- ≫ Sitio electrónico
+- Título 1
+- (Arial Bold, 15 pts, #1a374d)
+- Título 2
+- (Arial Bold, 13 pts, #a06c10)
+- Título 3
+- (Arial Italic, 13 pts, #356eb5)
+- ≫ Título 4
+- (Arial Regular, viñeta, 13 pts, #356eb5)
+- Título 5
+- (Arial Bold, 13 pts, #356eb5)
+
+> Notas: Este esquema será la base para la integración de los títulos
 
 ## Diapositiva 15
 
@@ -165,44 +190,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - Nota: Dependiendo del tipo de documento e instrucción se pueden omitir algunas jerarquías de los títulos.
 
-## Diapositiva 16
-
-  - FUENTES-PT
-- Contiene 4 niveles de título. Se usará los estilos de párrafo de esta carpeta cuando se esté integrando el Plan de trabajo.
-- Titulo1 (Arial Bold, 15pts, #1a374d) (Fuentes de información)
-- Titulo2 (Arial Bold, 13pts, #a06c10) (Unidad)
-- Titulo3 (Arial Italic, 13pts, #a06c10) (Básicas o complementarias)
-- Titulo4 (Arial Regular, 13pts, con viñeta #356eb5) (Bibliografía o documento o sitio electrónico)
-- fuentes-texto
-- como-citar
-- texto-como-citar
-- _[imagen]_
-
-## Diapositiva 17: Fuentes de información
-
-- _[imagen]_
-- Existen 3 carpetas con estilos de párrafo que permiten jerarquizar los títulos de acuerdo a los lineamientos del equipo de desarrollo.
-  - FUENTES-UNIDAD
-- Contiene dos niveles de títulos. Usar estos estilos de párrafo cuando se esté integrando una unidad.
-- Titulo1 (Arial Bold, 15pts, #1a374d) (Fuentes de información)
-- Titulo2 (Arial Italica, 13pts, con viñeta #356eb5) (Bibliografía y documentoo sitio electrónico)
-- fuentes-texto
-- como-citar
-- texto-como-citar (texto que va dentro del recuadro gris)
-
-## Diapositiva 18
-
-  - FUENTES-BYC
-- En esta carpeta se añade un tercer nivel de jerarquización. Usar esta carpeta cuando se solicite el título “Básicas” y “Complementarias”.
-- Titulo1 (Arial Bold, 15pts, #1a374d) (Fuentes de información)
-- Titulo2 (Arial Italic, 13pts, #a06c10) (Básicas y complementarias)
-- Titulo3 (Arial Regular, 13pts, con viñeta #356eb5) (Bibliografía y Documentoo sitio electrónico)
-- fuentes-texto
-- como-citar
-- texto-como-citar
-- _[imagen]_
-
-## Diapositiva 19: Uso de imágenes
+## Diapositiva 16: Uso de imágenes
 
 - Ejemplos:
 - Figura 1.
@@ -216,7 +204,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - Uso de estilo de párrafo centrado, está situado a abajo de la imagen para equilibrar los pesos y
 - el espacio.
 
-## Diapositiva 20
+## Diapositiva 17
 
 - En el caso de no tener espacio debajo de la imagen, colocar el pie de imagen en el lateral, con el estilo de párrafo pie_imagen_izquierda. Alinear el pie al borde inferior de la imagen, como se muestra en la imagen.
 - Uso de pie de imagen
@@ -224,7 +212,15 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 21
+## Diapositiva 18
+
+- Observaciones para Ligas en documento antes de exportar a PDF
+- Revisar en la pestaña de hipervínculos, que los enlaces no marquen errores de funcionalidad (Punto color ROJO), en caso de observar en color Verde, la liga es funcional.
+- En caso de corte silábico verificar que los enlaces no pierdan funcionalidad, de ser el caso, colocarlo manualmente en el texto requerido por el hipervínculo.
+- _[imagen]_
+- _[imagen]_
+
+## Diapositiva 19
 
   - Ligas en documento PDF
 - El formato de PDF, automáticamente vincula el texto que refiera a un hipervínculo, tomando la dirección en la línea de párrafo hasta donde está salte del mismo.
@@ -236,14 +232,14 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - En los recuadros se resalta la cantidad de texto que será vinculada
 
-## Diapositiva 22: Ejemplo de pie de imagen PDF
+## Diapositiva 20: Ejemplo de pie de imagen PDF
 
 - Colocar dos colores distintos al pie de la imagen, la liga se genera en automático (DWI colocará un recuadro transparente para que no se activen los enlaces) y sólo si AP lo indica en el guion se deberán activar.
 - _[imagen]_
 - Texto pie de imágen (#a06c10)
 - Texto liga pie de imagen (#c99335)
 
-## Diapositiva 23
+## Diapositiva 21
 
 - Características de las tablas
 - _[imagen]_
@@ -256,7 +252,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - Las filas se distinguirán por los colores de relleno blanco y color número 3 de la paleta (#c99335) en matiz al 20%.
 - Se sugiere mantener la altura de los encabezados de la tabla a 30 px, con doble línea de texto a 38 px.
 
-## Diapositiva 24
+## Diapositiva 22
 
 - Las líneas divisorias tendrán un grosor de 1 pt en el color 3 de la paleta (#c99335). En el encabezado no se deberá marcar las líneas divisorias.
 - Las filas se distinguirán por los colores de relleno blanco y color número 3 de la paleta (#c99335) en matiz al 20%.
@@ -264,7 +260,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - El pie de tabla se colocará en la parte de abajo de la tabla a una distancia de 30 px.
 - _[imagen]_
 
-## Diapositiva 25
+## Diapositiva 23
 
 - Maquetación
 - _[imagen]_
@@ -274,23 +270,24 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
   - Ejemplo:
 - Se piensa que el 83.7% de las personas no conoce
 
-## Diapositiva 26
+## Diapositiva 24
 
 - _[imagen]_
 - _[imagen]_
 - Portada de documentos de evaluación (Visualización)
 - Para los documentos como rúbricas, listas de cotejo, y criterios de evaluación se coloca debajo que es el Material del curso, y después queda D. R. Facultad de Medicina, UNAM.
-- La siguiente hoja de la portada se visualizará igual que el formato editable de las actividades.
+- En la portada se colocará como título un identificador del documento (Rúbrica, Lista de cotejo, Casos clínicos, entre otros).
+- La siguiente hoja de la portada se visualizará el título de la actividad y el inicio del contenido.
 - _[imagen]_
 
-## Diapositiva 27: Características generales de los documentos de Actividad (Word):
+## Diapositiva 25: Características generales de los documentos de Actividad (Word):
 
 - _[imagen]_
 - Para los documentos editables de las actividades se colocarán:
   - Las cornisas del título del curso según corresponda.
   - En el pie de la página el nombre del curso y derechos reservados.
 
-## Diapositiva 28: Características generales de los documentos de Actividad (Word):
+## Diapositiva 26: Características generales de los documentos de Actividad (Word):
 
 - _[imagen]_
 - Estos documentos son para descarga, se solicita en formato word para uso del estudiante.
@@ -300,7 +297,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - El texto de la tabla se encuentra a 11 pts.
 - Se sugiere mantener la altura de los encabezados de la tabla a 0.8 cm, con doble línea de texto a 1.2 cm.
 
-## Diapositiva 29
+## Diapositiva 27
 
 - Usar la misma jerarquía de colores en los encabezados de la tabla, como se usa en las tablas de los PDF de lectura.
   - Encabezado 1 color 5 (#1a374d)
@@ -311,13 +308,59 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - Las filas se distinguirán por los colores de relleno blanco y color #f4e9d7
 - _[imagen]_
 
-## Diapositiva 30
+## Diapositiva 28
 
 - Tanto encabezado como pie de página se deberán de actualizar de acuerdo al nombre de la unidad que se está trabajando.
 - Mismo parámetro que las cornisas. (Slide 11)
 - _[imagen]_
 
-## Diapositiva 31: Nomenclatura
+## Diapositiva 29: Características generales de los documentos PowerPoint:
+
+- _[imagen]_
+- El título tiene un puntaje máximo de 54 pts y un mínimo de 28 pts, alineado a la derecha.
+- El texto se encuentra alineado a la derecha, en Arial a 20 pt con un interlineado de 1.5.
+- Los títulos de las diapositivas tienen un puntaje de 20 pts.
+- Los colores dentro de la presentación se rigen por las jerarquías establecidas en la diapositiva 14.
+- Apoyate de las líneas guías para maquetar la información.
+- La plantilla posee diseños para cada necesidad del tipo de contenido.
+- _[imagen]_
+
+## Diapositiva 30
+
+- _[imagen]_
+- Pasos en plataforma
+- Carpeta de asesor
+- Integrador Web: Integrar la carpeta en la secuencia de estudio, colocar únicamente la flecha de regreso en la descripción, verificando que la interactividad lleve adecuadamente a la pestaña correspondiente y ocultarlo (ocultar para estudiantes).
+- Integrador Editorial: Subir los archivos que se indiquen en el guión y colocarles el nombre del recurso (No el del archivo).
+- _[imagen]_
+
+## Diapositiva 31
+
+- 1
+- _[imagen]_
+- Pasos en plataforma
+- Rúbricas
+- 2
+- _[imagen]_
+- Integrador Editorial: Subir los archivos de manera directa en la palabra rúbrica. Dar clic en mirar repositorios y agregar el archivo PDF, después seleccionas la casilla de abrir en ventana nueva.
+- 3
+- _[imagen]_
+- _[imagen]_
+- 4
+- _[imagen]_
+
+## Diapositiva 32: Documentos en Secuencia de estudio
+
+- _[imagen]_
+- Documentos (Editar ajustes)
+- Desmarcar la casilla de “Mostrar tipo”
+- Colocar “No indicar finalización de la actividad”
+- _[imagen]_
+- _[imagen]_
+- Actividades
+- Alinear a la derecha
+
+## Diapositiva 33: Nomenclatura
 
 - Para nombrar los archivos pdf, colocaremos el título del documento y la unidad que se está trabajando, todo en minúsculas y sin colocar algún tipo de carácter especial, los espacios se marcan con un guión bajo.
 - Ejemplo:
@@ -325,32 +368,32 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - nocion_cuerpo_u2
 - _[imagen]_
 
-## Diapositiva 32: Exportar
+## Diapositiva 34: Exportar
 
 - Para exportar el documento nos iremos a Archivo>exportar>elegir formato Adobe PDF (Interactivo).
 - _[imagen]_
 
-## Diapositiva 33
+## Diapositiva 35
 
 - Parámetros:
 - _[imagen]_
 - _[imagen]_
 - NOTA: Los documentos PDF deben pesar menos de 1MB, en casos de documentos con muchas imágenes puede sobrepasar ese peso, por lo que se puede valorar cambiar la calidad JPEG a media, verificar que después de estos cambios no se pierda calidad en la imagen y en casos de imágenes con textos sean legibles.
 
-## Diapositiva 34: LINEAMIENTOS Web
+## Diapositiva 36: LINEAMIENTOS Web
 
 - Educación continua
 
-## Diapositiva 35: Recursos que se pueden utilizar para la sección de Introducción para visualización en dispositivos.
+## Diapositiva 37: Recursos que se pueden utilizar para la sección de Introducción para visualización en dispositivos.
 
 - _[imagen]_
 - Galería de imágenes nativa de plataforma.
 - Para la correcta visualización del recurso galería, todas las imágenes a mostrarse deben de mantener un único formato, ya sea horizontal o vertical, no se pueden intercalar los formatos ya que al ser responsivo ajusta automáticamente la altura del recurso.
 - Tamaño máximo para las imágenes720 px x 480 px.
-- Homologar para que todas las imágenes se visualicen en formato horizontal. Si las imágenes son verticale, colocar un marco, para que se ajuste al formato horizontal
+- Homologar para que todas las imágenes se visualicen en formato horizontal. Si las imágenes son verticales, colocar un marco, para que se ajuste al formato horizontal
 - Nota: Las imágenes que envíen en los guiones deben de tener como tamaño mínimo 420 x 768.
 
-## Diapositiva 36: Elementos en plataforma
+## Diapositiva 38: Elementos en plataforma
 
 - _[imagen]_
 - Gráficos e interactivos
@@ -361,7 +404,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - Para las tablas y listas, considerar que estas sean lo más resumidas posible, ya que, al estar dentro de un recurso la visualización se va complicando.Revisar que el contenido de las tablas o infografías que se solicitan en los guiones instruccionales se entregue en formato editable para agilizar la integración, sin que se tenga que transcribir.
 - _[imagen]_
 
-## Diapositiva 37: Recursos (HTML) Nativos de Moodle
+## Diapositiva 39: Recursos (HTML) Nativos de Moodle
 
 - _[imagen]_
 - _[imagen]_
@@ -372,20 +415,96 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - Notas de Post-It.
 - _[imagen]_
 
-## Diapositiva 38
+## Diapositiva 40
 
 - _[imagen]_
 - Fuentes de información en la Introducción del Encuadre o Unidad
 - Cuando en la introducción hay fuentes de información van debajo con su formato correspondiente.
 - Se usará esta jerarquía cuando se esté integrando el Plan de trabajo.
 - Titulo1 (Arial Bold, 15pts, #1a374d) (Fuentes de información)
-- Titulo2 (Arial Italica, 13pts, con viñeta #356eb5) (Bibliografía y documentoo sitio electrónico)
+- ≫ Titulo4 (Arial, 13pts, con viñeta #356eb5) (Bibliografía y documentoo sitio electrónico)
+- Nota: Los enlaces colocados dentro esta sección se mantendrán activos.
+- _[imagen]_
 
-## Diapositiva 39: Recurso de Moodle tipo Documento Página HTML
+## Diapositiva 41: Actividades de Moodle
 
+- _[imagen]_
+- Este tipo de actividades se generan desde Moodle.
+- El tipo de actividades que normalmente se solicitan son: Subir archivo, Foro, Cuestionario y Wiki.
+- Para fines de lograr una homogeneidad en las actividades de todas las asignaturas, a continuación se enlistan especificaciones que se deben de incluir en la configuración de las mismas:
+- Título de la actividad *
+- La plataforma Moodle no permite el uso de cursivas para ningún título.
+- Descripción de la actividad *
+  - Dentro de la descripción favor de cerciorarse que los enlaces a páginas web o a documentos abran en una ventana emergente.
+  - Incrustar el Botón de Regresar.
+- * Información establecida en el guión.
+- _[imagen]_
+
+## Diapositiva 42: Actividades de Moodle
+
+- _[imagen]_
+- Calificación - Mantener estos parámetros en la configuración.
+- Configuraciones comunes del módulo
+  - Número ID - Colocar el ID de cada actividad, tomando como lógica que para la Actividad 1 de la Unidad 1 sea u1act1, y así sucesivamente.
+  - Modo de grupo - Elegir No hay grupos.
+- Finalización de actividad
+  - Seguimiento de finalización - Elegir No indicar finalización de la actividad.
+- _[imagen]_
+
+## Diapositiva 43
+
+- Características actividades Moodle
+- _[imagen]_
+- Carpeta de asesor
+- Integrador Web: Integrar la carpeta en la secuencia de estudio, colocar únicamente la flecha de regreso en la descripción, verificando que la interactividad lleve adecuadamente a la pestaña correspondiente y ocultarlo (ocultar para estudiantes).
+- Actividades y recursos
+- Debe colocarse el botón de regreso, revisar que el enlace dirija a la pestaña correcta.
+- _[imagen]_
+
+## Diapositiva 44: Autoevaluaciones
+
+- Las autoevaluaciones se integran en Moodle por medio del Recurso tipo Archivo.
+- Las especificaciones que se deben de incluir en la configuración son:
+- Título de la autoevaluación *
+- Subir el paquete HTML del recurso del catálogo de CRM
+  - Recuerda que el paquete se sube en ZIP y después de descomprimirlo se debe de seleccionar el archivo Index como el Archivo principal.
+- * Información establecida en el guión.
+- _[imagen]_
+
+## Diapositiva 45: Autoevaluaciones
+
+- _[imagen]_
+- Apariencia
+  - Mostrar - Elegir Ventana emergente.
+- Finalización de actividad
+  - Seguimiento de finalización - Elegir No indicar finalización de la actividad.
+- _[imagen]_
+
+## Diapositiva 46: Autoevaluaciones
+
+- _[imagen]_
+- Verificar que las Retroalimentaciones, Número de intentos, Número de reactivos y Aleatoriedad de los reactivos sean los establecidos en el guión.
+
+## Diapositiva 47: Documentos HTML en Secuencia de estudio
+
+- _[imagen]_
+- Documentos (Editar ajustes)
+- Desmarcar la casilla de “Mostrar tipo”
+- Colocar “No indicar finalización de la actividad”
+- _[imagen]_
+- _[imagen]_
+- Actividades
+- Alinear a la derecha
+
+## Diapositiva 48: Recurso de Moodle tipo Documento Página HTML
+
+- Texto portada Bold
 - _[imagen]_
 - Se recomienda que cualquier recurso del catálogo de CRM vaya en este archivo, a excepción de los recursos Tabla RA02-24 y Esquema RA03-24.
 - El contenido siempre se queda alineado a la izquierda; encabezado, títulos, autores y contenido (con base en lineamientos editoriales; Diapositivas 5 a 8) tal como se ve en la imagen.
+- Título Portada Bold
+- Texto autores
+- Regular
 - Título 1 (20 px, #1a374d)
 - Título 2 (18.4 px, #a06c10)
 - Titulo3 (18.4 px, #356eb5)
@@ -395,14 +514,15 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - Como apoyo visual para dividir entre portada y contenido.
 - No lleva texto.
 - El título de “Introducción” se coloca tras este bloque.
+- _[imagen]_
 
-## Diapositiva 40
+## Diapositiva 49
 
 - Para el texto resaltado en plataforma se recomienda usar un máximo de 5 de manera consecutiva, los hay en azul y dorado.
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 41
+## Diapositiva 50
 
 - _[imagen]_
 - Excepciones de título principal en Moodle
@@ -414,7 +534,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - Nota. Lo que está en amarillo no se puede modificar el formato.
 
-## Diapositiva 42: Recursos HTML (CRM) permitidos en Documento Página HTML
+## Diapositiva 51: Recursos HTML (CRM) permitidos en Documento Página HTML
 
 - _[imagen]_
 - _[imagen]_
@@ -434,13 +554,13 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - Tríptico
 - Los recursos listados están adaptados a la plantilla del documento y son responsivos con sus limitantes mencionadas más adelante.
 
-## Diapositiva 43: Recursos interactivos del CRM
+## Diapositiva 52: Recursos interactivos del CRM
 
 - Inclusión de recursos
 - Los recursos a utilizar se descargarán del sitio: https://crm.cuaed.unam.mx/
 - _[imagen]_
 
-## Diapositiva 44: Recursos integrados dentro de la plantilla
+## Diapositiva 53: Recursos integrados dentro de la plantilla
 
 - _[imagen]_
 - Hojas de estilos y ubicación de los recursos dentro de la plantilla HTML
@@ -449,7 +569,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - Nota: no aparecerán todos los recursos, sólo los que se piden de manera frecuente o presentan problemas en móviles.
 
-## Diapositiva 45: Uso de imágenes para contenido
+## Diapositiva 54: Uso de imágenes para contenido
 
 - _[imagen]_
 - Las imágenes a utilizar deberán cumplir ciertos criterios para su uso dentro de la UApA.
@@ -459,7 +579,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - Cuando se ocupe inteligencia artificial para la creación de imágenes, poner el sitio donde fue generada y el prompt utilizado en los editables.
 - _[imagen]_
 
-## Diapositiva 46: Recursos interactivo hot spot
+## Diapositiva 55: Recursos interactivo hot spot
 
 - _[imagen]_
 - Edición de los puntos de referencia.
@@ -469,7 +589,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 47
+## Diapositiva 56
 
 - Descripción: Hot spot RC06
 - _[imagen]_
@@ -483,7 +603,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 48
+## Diapositiva 57
 
 - Fichero de conceptos
 - _[imagen]_
@@ -492,7 +612,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 49
+## Diapositiva 58
 
 - Línea de tiempo
 - _[imagen]_
@@ -501,13 +621,13 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 50
+## Diapositiva 59
 
 - Nota: Estas recomendaciones tienen que ver con la presentación de contenido en dispositivos móviles.
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 51
+## Diapositiva 60
 
 - _[imagen]_
 - Tarjeta giratoria RC17-24
@@ -516,14 +636,14 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - Para la parte trasera los caracteres recomendados serán de 150-160 con espacios
 - _[imagen]_
 
-## Diapositiva 52
+## Diapositiva 61
 
 - _[imagen]_
 - Tarjeta giratoria RC17-24
 - Si se rebasan los caracteres el recurso se romperá mostrando el texto desbordado, siendo más notorio en versiones móviles.
 - _[imagen]_
 
-## Diapositiva 53
+## Diapositiva 62
 
 - Tríptico RC10-24
 - Se mostrarán contenidos, en portada y en la parte interna, dividida en tres, este tipo de recurso NO PERMITE el uso de imágenes, si se visualiza en móviles el recurso tomará un tamaño menor, siendo muy complicado darle scroll al texto. Se recomienda información corta y concisa.
@@ -531,14 +651,14 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 54
+## Diapositiva 63
 
 - Tríptico RC10-24
 - Versión móvil
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 55
+## Diapositiva 64
 
 - Actividades y Autoevaluaciones
 - _[imagen]_
@@ -549,7 +669,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 56
+## Diapositiva 65
 
 - Actividades y Autoevaluaciones
 - _[imagen]_
@@ -558,7 +678,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 57
+## Diapositiva 66
 
 - Actividades y Autoevaluaciones
 - _[imagen]_
@@ -566,7 +686,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - Llevan por nombre listaReactivos.js y configRecurso.js
 - _[imagen]_
 
-## Diapositiva 58
+## Diapositiva 67
 
 - Falso-verdadero RA08-24
 - _[imagen]_
@@ -575,7 +695,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - A: define si es false o true (falso-verdadero)
 - F: respuestas, la primera de arriba-abajo siempre será la correcta, independiente si la opción es falso o verdadero
 
-## Diapositiva 59
+## Diapositiva 68
 
 - Falso-verdadero RA08-24
 - _[imagen]_
@@ -587,7 +707,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - var mezclarPreguntas define si se muestran de manera aleatoria con valores true y false.
 - var encabezados define las palabras que estarán de encabezado, se pueden cambiar por “Sí” o “No”.
 
-## Diapositiva 60
+## Diapositiva 69
 
 - Opción múltiple RA07-23
 - listaReactivos.js
@@ -597,7 +717,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - En caso de no tener respuestas, se pondrá en las opciones Correcto / Incorrecto, o se dejará vacío el espacio entre las comillas “”.
 - _[imagen]_
 
-## Diapositiva 61
+## Diapositiva 70
 
 - Falso-verdadero RA08-24
 - _[imagen]_
@@ -608,7 +728,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - var reactivosMostrar define la cantidad de reactivos que se mostrarán, aunque estos rebasen la cantidad, es decir de 20 preguntas solo muestra 10 etc.
 - var mezclarPreguntas define si se muestran de manera aleatoria con valores true y false.
 
-## Diapositiva 62
+## Diapositiva 71
 
 - Falso-verdadero RA08-24
 - _[imagen]_
@@ -618,7 +738,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - var mostrarRetroFinal true: muestra retro por aciertos; false: no muestra retro
 - var textoRetroGeneral texto independiente de calificación; no importando la calificación se puede poner un texto extra, '' para dejar en blanco.
 
-## Diapositiva 63
+## Diapositiva 72
 
 - Opción múltiple RA07-23
 - _[imagen]_
@@ -627,7 +747,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - false: oculta *.
 - _[imagen]_
 
-## Diapositiva 64
+## Diapositiva 73
 
 - Opción múltiple RA07-23
 - var califXaciertos true: se evalúa por número de aciertos; false: se evalúa sobre 10
@@ -635,7 +755,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - Sección: Preguntas frecuentes
 - _[imagen]_
 
-## Diapositiva 65
+## Diapositiva 74
 
 - _[imagen]_
 - Recursos NO RECOMENDADOS para visualización responsiva
@@ -646,7 +766,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 66
+## Diapositiva 75
 
 - _[imagen]_
 - Recursos NO RECOMENDADOS para visualización responsiva
@@ -659,26 +779,30 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 67: Pie de Imagen
+## Diapositiva 76: Pie de Imagen
 
 - En los dispositivos móviles los Pie de Imagen muy largos aumentan el scroll, por lo que, se sugiere generar un enlace corto con la ayuda de algún software creado para este fin.
 - Los pies de imagen se incluyen en un sólo color de texto.
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 68: Integración de Vídeos (incrustados desde YouTube)
+## Diapositiva 77: Integración de Vídeos (incrustados desde YouTube)
 
 - Por cuestiones de economía de espacio en los servidores de las plataformas los materiales en Video se subirán al canal oficial del SUAyED FacMed: http://www.youtube.com/@suayedfacmed
+- La producción puede ser paralela a la integración de la unidad de la asignatura y se colocará un video de muestra (este ejemplo), durante el tiempo que se integra, válida por parte de Diseño Instruccional y se sube el video a la plataforma de streaming oficial en su categoría correspondiente.
+- _[imagen]_
+
+## Diapositiva 78: Integración de Vídeos (incrustados desde YouTube)
+
 - Para realizar la incrustación se utiliza la siguiente Línea:
 - _[imagen]_
-- La producción puede ser paralela a la integración de la UApA y se colocará una de muestra (este ejemplo), durante el tiempo que se integra y sube el video.
 
-## Diapositiva 69: Integración de Vídeos (incrustados desde YouTube)
+## Diapositiva 79: Integración de Vídeos (incrustados desde YouTube)
 
 - Dentro del guión se colocará la instrucción y los datos para la descripción del Video en el siguiente orden:
-- Cursos
-- Video del Curso (Nombre del Curso)
-- Tema (Número del Tema). (Título del Tema)
+- Asignaturas
+- Video de la Asignatura (Nombre de la Asignatura)
+- Unidad (Número de la Unidad). (Título de la Unidad)
 - (c) Secretaría de Universidad Abierta y Educación a Distancia de la Facultad de Medicina, UNAM, 2025
 - _[imagen]_
 - El formato para la cita al pie es:
