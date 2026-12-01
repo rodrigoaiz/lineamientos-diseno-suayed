@@ -32,7 +32,9 @@ zip -qr "$out/iconos.zip" íconos -x '*.DS_Store'
 # Texto para otros proyectos: carpeta lineamientos/ con los .md, el CHANGELOG y la versión
 mkdir "$out/lineamientos" && cp texto/*.md CHANGELOG.md "$out/lineamientos/" && echo "$tag" > "$out/lineamientos/VERSION"
 (cd "$out" && zip -qr lineamientos-texto.zip lineamientos)
+# GitHub renombra los adjuntos (espacios → puntos); el zip conserva los nombres para quien vaya a publicar
+zip -q0 "$out/pptx-originales.zip" ./*.pptx
 git push origin main "$tag"
 gh release create "$tag" --title "$tag" --notes-from-tag \
-  ./*.pptx ./*.docx Acuerdos/*.docx "$out/Logotipos.zip" "$out/iconos.zip" "$out/lineamientos-texto.zip"
+  ./*.pptx ./*.docx Acuerdos/*.docx "$out/Logotipos.zip" "$out/iconos.zip" "$out/lineamientos-texto.zip" "$out/pptx-originales.zip"
 rm -rf "$out"

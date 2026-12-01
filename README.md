@@ -50,7 +50,7 @@ O desde el navegador: **Releases → Latest → Assets**.
 
 Requiere [uv](https://docs.astral.sh/uv/) (`brew install uv`) para extraer el texto y [GitHub CLI](https://cli.github.com/) para publicar.
 
-Los pptx no están en git, pero el Release lleva los 6: si clonaste el repo, primero baja los de la última versión en la raíz con `gh release download -R rodrigoaiz/lineamientos-diseno-suayed -p '*.pptx'`.
+Los pptx no están en git, pero el Release lleva los 6: si clonaste el repo, primero baja los de la última versión en la raíz con `gh release download -R rodrigoaiz/lineamientos-diseno-suayed -p pptx-originales.zip && unzip -o pptx-originales.zip && rm pptx-originales.zip` (los pptx sueltos del Release tienen el nombre cambiado por GitHub).
 
 1. Reemplaza los archivos (mismo nombre y ruta; no hagas copias "v2" ni "Anteriores": cada versión queda en su Release) y corre `uv run scripts/extraer.py`. `git diff texto/` te muestra qué texto cambió: úsalo para escribir el CHANGELOG.
 2. Anota los cambios en `CHANGELOG.md`: renombra `## [Sin publicar]` a `## [X.Y.Z] - AAAA-MM-DD`, deja un `## [Sin publicar]` vacío arriba y agrega el enlace al final.
