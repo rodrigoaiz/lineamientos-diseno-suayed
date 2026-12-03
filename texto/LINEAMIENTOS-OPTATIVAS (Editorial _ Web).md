@@ -354,8 +354,7 @@ Extraído de `LINEAMIENTOS-OPTATIVAS (Editorial _ Web).pptx`. No editar: se rege
 - No tienen contraportada.
 - Tiene pie de página con el texto:
   - Material de la asignatura mixta o a distancia <titulo de la asignatura>D. R. Facultad de Medicina, UNAM.
-- Se activa la capa en plantilla carta_descriptiva (Licenciatura, asignatura y unidad).
-- _[imagen]_
+- Se encuentra plantilla para carta descriptiva:Plantilla_carta_descriptiva_03DIC26
 
 ## Diapositiva 32
 

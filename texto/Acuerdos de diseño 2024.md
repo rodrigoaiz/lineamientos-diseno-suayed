@@ -1,6 +1,6 @@
-# Acuerdos de diseño 2024
+# Acuerdos de diseño 2024
 
-Extraído de `Acuerdos/Acuerdos de diseño 2024.docx`. No editar: se regenera con `uv run scripts/extraer.py`.
+Extraído de `Acuerdos/Acuerdos de diseño 2024.docx`. No editar: se regenera con `uv run scripts/extraer.py`.
 
 Acuerdos de diseño 2024
 

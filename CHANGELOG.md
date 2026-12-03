@@ -11,6 +11,18 @@ Secciones por versión: `Agregado`, `Cambiado`, `Eliminado`, `Corregido`.
 
 ## [Sin publicar]
 
+## [1.1.0] - 2026-12-03
+
+### Cambiado
+- **Fuentes de información en la introducción del Encuadre o Unidad** (Obligatorias diap. 49, PLIIS diap. 48, Educación Continua diap. 40): ya no van "debajo"; se colocan en un bloque **antes de la pleca de Panorama o Secuencia de estudio**. En PLIIS se agrega la nota de que los enlaces de esta sección se mantienen activos.
+- Educación Continua: la jerarquía de fuentes pasa de puntos a píxeles: Título 1 en Bold 20 px #1a374d (antes Arial Bold 15 pts) y Título 4 en 18.4 px con viñeta #356eb5 (antes Arial 13 pts).
+- Obligatorias: los documentos de evaluación (visualización) **ya no llevan portada ni contraportada**; el título de la actividad va en la primera página (diap. 28).
+- Obligatorias y Optativas: la carta descriptiva usa una plantilla propia, `Plantilla_carta_descriptiva_03DIC26`, en vez de activar una capa (Obligatorias diap. 30, Optativas diap. 31).
+
+### Agregado
+- Educación Continua: fuentes de información en el recurso Documento Página HTML; van al final del contenido con la misma jerarquía (80 diapositivas, antes 79).
+- Obligatorias: configuración por defecto de las evaluaciones Moodle y las cuatro opciones de retroalimentación (respuesta correcta con mensaje, símbolo con mensaje, solo símbolo, solo respuesta), en las diap. 59–61 (104 diapositivas, antes 102).
+
 ## [1.0.0] - 2026-11-30
 
 Primera versión bajo control de versiones.
@@ -51,5 +63,6 @@ Respecto a las versiones de septiembre (Educación Continua) y octubre de 2026 (
 ### Eliminado
 - Obligatorias: organización de archivos en el drive (Repositorio Editorial) y la sección Plataforma.
 
-[Sin publicar]: https://github.com/rodrigoaiz/lineamientos-diseno-suayed/compare/v1.0.0...HEAD
+[Sin publicar]: https://github.com/rodrigoaiz/lineamientos-diseno-suayed/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/rodrigoaiz/lineamientos-diseno-suayed/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/rodrigoaiz/lineamientos-diseno-suayed/releases/tag/v1.0.0

@@ -325,24 +325,19 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 ## Diapositiva 28
 
 - _[imagen]_
-- Portada de documentos de evaluación (Visualización)
-- En la portada se colocará como título un identificador del documento (Rúbrica, Lista de cotejo, Casos clínicos, entre otros).
+- Documentos de evaluación (Visualización)
+- No tiene portada, ni contraportada.
 - No lleva datos de licenciatura, asignatura y unidad en la portada, en algunos casos particulares los solicitan, si es el caso en plantilla activar capa Info_asignatura.
-- La siguiente hoja de la portada se visualizará el título de la actividad y el inicio del contenido.
-- _[imagen]_
-- _[imagen]_
+- En la primera página se visualizará el título de la actividad y el inicio del contenido.
+- Existe versión vertical y horizontal.
 
 ## Diapositiva 29
 
 - Características generales de los documentos de visualización (PDF)
 - _[imagen]_
-- _[imagen]_
-- Existe versión vertical y horizontal.
-- No tienen contraportada.
 - Tiene pie de página con el texto:
   - Material de la asignatura mixta o a distancia <titulo de la asignatura>D. R. Facultad de Medicina, UNAM.
 - Para el desarrollo del contenido, se mantienen los mismos parámetros que los documentos de lectura (Jerarquía de títulos, tablas, uso de imágenes, cuadro de texto resaltado).
-- _[imagen]_
 
 ## Diapositiva 30
 
@@ -350,11 +345,11 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - (Carta descriptiva)
 - _[imagen]_
 - Existe solo versión horizontal.
+- La portada debe incluir la información de la Licenciatura, Asignatura y Unidad.
 - No tienen contraportada.
 - Tiene pie de página con el texto:
   - Material de la asignatura mixta o a distancia <titulo de la asignatura>D. R. Facultad de Medicina, UNAM.
-- Se activa la capa en plantilla carta_descriptiva (Licenciatura, asignatura y unidad).
-- _[imagen]_
+- Se encuentra plantilla para carta descriptiva:Plantilla_carta_descriptiva_03DIC26
 
 ## Diapositiva 31
 
@@ -515,13 +510,13 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 
 ## Diapositiva 49
 
+- _[imagen]_
 - Fuentes de información en la Introducción del Encuadre o Unidad
-- Cuando en la introducción hay fuentes de información van debajo con su formato correspondiente.
+- Cuando en la introducción hay fuentes de información se colocan en un bloque antes de la pleca de panorama o secuencia de estudio con su formato correspondiente.
 - Se usará esta jerarquía cuando se esté integrando el Plan de trabajo.
 - Titulo1 (20 px, #1a374d) (Fuentes de información)
 - Titulo4 (18.4 px, con viñeta #356eb5) (Bibliografía y documentoo sitio electrónico)
 - Nota: Los enlaces colocados dentro esta sección se mantendrán activos.
-- _[imagen]_
 - _[imagen]_
 
 ## Diapositiva 50: Unidades
@@ -608,10 +603,31 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 
 ## Diapositiva 59: Evaluaciones Moodle
 
-- Configuración para visualización de los resultados de evaluación
+- Así aparece la configuración por default en las evaluaciones, dependiendo de la instrucción se activan o desactivan las casillas indicadas.
+- _[imagen]_
 - _[imagen]_
 
-## Diapositiva 60: Autoevaluaciones
+## Diapositiva 60: Evaluaciones Moodle
+
+- Configuración para visualización de los resultados de evaluación
+- Mostrar respuesta correcta y retro específica (Mensaje con Comentario correcta / incorrecta)
+- _[imagen]_
+- _[imagen]_
+- Mostrar si fuese correcta y retro específica (Símbolo y Mensaje correcta / incorrecta)
+- _[imagen]_
+- _[imagen]_
+
+## Diapositiva 61: Evaluaciones Moodle
+
+- Configuración para visualización de los resultados de evaluación
+- Mostrar solo si fuese correcta (Solo símbolo correcta / incorrecta)
+- _[imagen]_
+- _[imagen]_
+- Mostrar la respuesta únicamente (Sin símbolo o Mensaje correcta / incorrecta)
+- _[imagen]_
+- _[imagen]_
+
+## Diapositiva 62: Autoevaluaciones
 
 - Las autoevaluaciones se integran en Moodle por medio del Recurso tipo Archivo.
 - Las especificaciones que se deben de incluir en la configuración son:
@@ -621,7 +637,7 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - * Información establecida en el guión.
 - _[imagen]_
 
-## Diapositiva 61: Autoevaluaciones
+## Diapositiva 63: Autoevaluaciones
 
 - _[imagen]_
 - Apariencia
@@ -633,12 +649,12 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - _[imagen]_
 - Alinear a la derecha
 
-## Diapositiva 62: Autoevaluaciones
+## Diapositiva 64: Autoevaluaciones
 
 - _[imagen]_
 - Verificar que las Retroalimentaciones, Número de intentos, Número de reactivos y Aleatoriedad de los reactivos sean los establecidos en el guión.
 
-## Diapositiva 63: Documentos HTML en Secuencia de estudio
+## Diapositiva 65: Documentos HTML en Secuencia de estudio
 
 - _[imagen]_
 - Documentos (Editar ajustes)
@@ -649,7 +665,7 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - Actividades
 - Alinear a la derecha
 
-## Diapositiva 64: Recurso de Moodle tipo Documento Página HTML
+## Diapositiva 66: Recurso de Moodle tipo Documento Página HTML
 
 - _[imagen]_
 - _[imagen]_
@@ -662,13 +678,13 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - Título 5 (18.4 px, #126e82)
 - _[imagen]_
 
-## Diapositiva 65
+## Diapositiva 67
 
 - Para resaltar cuadros de texto en el documento HTML, se recomienda utilizar un máximo de cuatro tonos consecutivos, disponibles en azul y aqua.
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 66
+## Diapositiva 68
 
 - _[imagen]_
 - Excepciones de título principal en Moodle
@@ -680,7 +696,7 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - _[imagen]_
 - Nota. Lo que está en amarillo no se puede modificar el formato.
 
-## Diapositiva 67
+## Diapositiva 69
 
 - Características actividades Moodle
 - _[imagen]_
@@ -690,7 +706,7 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - Debe colocarse el botón de regreso, revisar que el enlace dirija a la pestaña correcta.
 - _[imagen]_
 
-## Diapositiva 68
+## Diapositiva 70
 
 - Lección Moodle
 - _[imagen]_
@@ -698,7 +714,7 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - Con el objetivo de que la presentación del contenido no se comprima.
 - Este tipo de recursos no llevan portada.
 
-## Diapositiva 69: Recursos HTML (CRM) permitidos en Documento Página HTML
+## Diapositiva 71: Recursos HTML (CRM) permitidos en Documento Página HTML
 
 - _[imagen]_
 - _[imagen]_
@@ -718,13 +734,13 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - Tríptico
 - Los recursos listados están adaptados a la plantilla del documento y son responsivos con sus limitantes mencionadas más adelante.
 
-## Diapositiva 70: Recursos interactivos del CRM
+## Diapositiva 72: Recursos interactivos del CRM
 
 - Inclusión de recursos
 - Los recursos a utilizar se descargarán del sitio: https://crm.cuaieed.unam.mx/
 - _[imagen]_
 
-## Diapositiva 71: Recursos integrados dentro de la plantilla
+## Diapositiva 73: Recursos integrados dentro de la plantilla
 
 - _[imagen]_
 - Hojas de estilos y ubicación de los recursos dentro de la plantilla HTML
@@ -733,7 +749,7 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - _[imagen]_
 - Nota: no aparecerán todos los recursos, sólo los que se piden de manera frecuente o presentan problemas en móviles.
 
-## Diapositiva 72: Uso de imágenes para contenido
+## Diapositiva 74: Uso de imágenes para contenido
 
 - _[imagen]_
 - Las imágenes a utilizar deberán cumplir ciertos criterios para su uso dentro de la UApA.
@@ -743,7 +759,7 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - Cuando se ocupe inteligencia artificial para la creación de imágenes, poner el sitio donde fue generada y el prompt utilizado en los editables.
 - _[imagen]_
 
-## Diapositiva 73: Recursos interactivo hot spot
+## Diapositiva 75: Recursos interactivo hot spot
 
 - _[imagen]_
 - Edición de los puntos de referencia.
@@ -753,7 +769,7 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 74
+## Diapositiva 76
 
 - Descripción: Hot spot RC06
 - _[imagen]_
@@ -767,7 +783,7 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 75
+## Diapositiva 77
 
 - Fichero de conceptos
 - _[imagen]_
@@ -776,7 +792,7 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 76
+## Diapositiva 78
 
 - Línea de tiempo
 - _[imagen]_
@@ -785,13 +801,13 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 77
+## Diapositiva 79
 
 - Nota: Estas recomendaciones tienen que ver con la presentación de contenido en dispositivos móviles.
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 78
+## Diapositiva 80
 
 - _[imagen]_
 - Tarjeta giratoria RC17-24
@@ -800,14 +816,14 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - Para la parte trasera los caracteres recomendados serán de 150-160 con espacios
 - _[imagen]_
 
-## Diapositiva 79
+## Diapositiva 81
 
 - _[imagen]_
 - Tarjeta giratoria RC17-24
 - Si se rebasan los caracteres el recurso se romperá mostrando el texto desbordado, siendo más notorio en versiones móviles.
 - _[imagen]_
 
-## Diapositiva 80
+## Diapositiva 82
 
 - Tríptico RC10-24
 - Se mostrarán contenidos, en portada y en la parte interna, dividida en tres, este tipo de recurso NO PERMITE el uso de imágenes, si se visualiza en móviles el recurso tomará un tamaño menor, siendo muy complicado darle scroll al texto. Se recomienda información corta y concisa.
@@ -815,14 +831,14 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 81
+## Diapositiva 83
 
 - Tríptico RC10-24
 - Versión móvil
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 82
+## Diapositiva 84
 
 - Actividades y Autoevaluaciones
 - _[imagen]_
@@ -833,7 +849,7 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 83
+## Diapositiva 85
 
 - Actividades y Autoevaluaciones
 - _[imagen]_
@@ -842,7 +858,7 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 84
+## Diapositiva 86
 
 - Actividades y Autoevaluaciones
 - _[imagen]_
@@ -850,7 +866,7 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - Llevan por nombre listaReactivos.js y configRecurso.js
 - _[imagen]_
 
-## Diapositiva 85
+## Diapositiva 87
 
 - Falso-verdadero RA08-24
 - _[imagen]_
@@ -858,28 +874,6 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - Q: espacio para la pregunta, debe estar envuelta por comillas
 - A: define si es false o true (falso-verdadero)
 - F: respuestas, la primera de arriba-abajo siempre será la correcta, independiente si la opción es falso o verdadero
-
-## Diapositiva 86
-
-- Falso-verdadero RA08-24
-- _[imagen]_
-- configRercurso.js
-- var maxIntentos define el número de intentos que tendrá el alumno para resolver la actividad.
-- var siguienteIntentoBlanco define si el intento inmediato recordará las respuestas correctas.
-- var elementosPorSegmento defiene el número de reactivos que se muestran en pantalla.
-- var reactivosMostrar define la cantidad de reactivos que se mostrarán, aunque estos rebasen la cantidad, es decir de 20 preguntas solo muestra 10 etc.
-- var mezclarPreguntas define si se muestran de manera aleatoria con valores true y false.
-- var encabezados define las palabras que estarán de encabezado, se pueden cambiar por “Sí” o “No”.
-
-## Diapositiva 87
-
-- Opción múltiple RA07-23
-- listaReactivos.js
-- Q: espacio para la pregunta, debe estar envuelta por comillas.
-- A: espacio contemplado para las opciones, se recomienda un mínimo de dos y un máximo de cinco, cada opción puede regresar una respuesta personalizada, para definir si es correcta o incorrecta se usarán los valores true / false dependiendo el caso.
-- F: respuestas, la primera de arriba-abajo siempre será la correcta, independiente si la opción es correcta o incorrecta. Se usará en caso de que sean respuestas únicas.
-- En caso de no tener respuestas, se pondrá en las opciones Correcto / Incorrecto, o se dejará vacío el espacio entre las comillas “”.
-- _[imagen]_
 
 ## Diapositiva 88
 
@@ -891,8 +885,30 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - var elementosPorSegmento defiene el número de reactivos que se muestran en pantalla.
 - var reactivosMostrar define la cantidad de reactivos que se mostrarán, aunque estos rebasen la cantidad, es decir de 20 preguntas solo muestra 10 etc.
 - var mezclarPreguntas define si se muestran de manera aleatoria con valores true y false.
+- var encabezados define las palabras que estarán de encabezado, se pueden cambiar por “Sí” o “No”.
 
 ## Diapositiva 89
+
+- Opción múltiple RA07-23
+- listaReactivos.js
+- Q: espacio para la pregunta, debe estar envuelta por comillas.
+- A: espacio contemplado para las opciones, se recomienda un mínimo de dos y un máximo de cinco, cada opción puede regresar una respuesta personalizada, para definir si es correcta o incorrecta se usarán los valores true / false dependiendo el caso.
+- F: respuestas, la primera de arriba-abajo siempre será la correcta, independiente si la opción es correcta o incorrecta. Se usará en caso de que sean respuestas únicas.
+- En caso de no tener respuestas, se pondrá en las opciones Correcto / Incorrecto, o se dejará vacío el espacio entre las comillas “”.
+- _[imagen]_
+
+## Diapositiva 90
+
+- Falso-verdadero RA08-24
+- _[imagen]_
+- configRercurso.js
+- var maxIntentos define el número de intentos que tendrá el alumno para resolver la actividad.
+- var siguienteIntentoBlanco define si el intento inmediato recordará las respuestas correctas.
+- var elementosPorSegmento defiene el número de reactivos que se muestran en pantalla.
+- var reactivosMostrar define la cantidad de reactivos que se mostrarán, aunque estos rebasen la cantidad, es decir de 20 preguntas solo muestra 10 etc.
+- var mezclarPreguntas define si se muestran de manera aleatoria con valores true y false.
+
+## Diapositiva 91
 
 - Falso-verdadero RA08-24
 - _[imagen]_
@@ -902,7 +918,7 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - var mostrarRetroFinal true: muestra retro por aciertos; false: no muestra retro
 - var textoRetroGeneral texto independiente de calificación; no importando la calificación se puede poner un texto extra, '' para dejar en blanco.
 
-## Diapositiva 90
+## Diapositiva 92
 
 - Opción múltiple RA07-23
 - _[imagen]_
@@ -911,7 +927,7 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - false: oculta *.
 - _[imagen]_
 
-## Diapositiva 91
+## Diapositiva 93
 
 - Opción múltiple RA07-23
 - var califXaciertos true: se evalúa por número de aciertos; false: se evalúa sobre 10
@@ -919,7 +935,7 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - Sección: Preguntas frecuentes
 - _[imagen]_
 
-## Diapositiva 92
+## Diapositiva 94
 
 - _[imagen]_
 - Recursos NO RECOMENDADOS para visualización responsiva
@@ -930,7 +946,7 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 93
+## Diapositiva 95
 
 - _[imagen]_
 - Recursos NO RECOMENDADOS para visualización responsiva
@@ -943,7 +959,7 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 94: Especificaciones generales que considerar al integrar una asignatura
+## Diapositiva 96: Especificaciones generales que considerar al integrar una asignatura
 
 - _[imagen]_
 - Verificar que todos los enlaces a páginas web o documentos no marquen error y abran en el sitio según lo solicitado en el guion.Y siempre se abran en una pestaña nueva.
@@ -951,21 +967,21 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - Antes de enviar la orden de Integración, Actualización o Correcciones finalizadas; realizar una revisión en modo responsivo para cerciorarse que todo se visualice de forma correcta, adicional revisar contra guión instruccional, teniendo presentes las especificaciones del mismo.
 - _[imagen]_
 
-## Diapositiva 95: Organización en el Drive
+## Diapositiva 97: Organización en el Drive
 
 - En la carpeta Repositorio Web, se creará una nueva carpeta con el nombre de la asignatura que estemos realizando.
 - Ejemplo:
 - Proyecto de Vida y Desarrollo Profesional
 - _[imagen]_
 
-## Diapositiva 96: Organización en el Drive
+## Diapositiva 98: Organización en el Drive
 
 - Dentro de la carpeta “Proyecto de Vida y Desarrollo Profesional” se subirán los editables de cada unidad.
 - Para los diseños creados en Canva, agregar un Bloc de notas con la URL y poder acceder a la versión editable.
 - Para las imágenes generadas con IA, del mismo modo agregar un Bloc de notas con la URL a la app donde se creó.
 - _[imagen]_
 
-## Diapositiva 97: Recuerda que…
+## Diapositiva 99: Recuerda que…
 
 - _[imagen]_
 - Los títulos tanto de los Recursos y Actividades de Moodle NO se puede colocar cursivas. La configuración de la plataforma no lo permite.
@@ -974,29 +990,29 @@ Extraído de `LINEAMIENTOS-OBLIGATORIAS (Editorial _ Web).pptx`. No editar: se r
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 98: Recuerda que…
+## Diapositiva 100: Recuerda que…
 
 - En el Alt Text y Title de las imágenes NO se puede colocar cursivas ni negritas.Recordando que… El texto alternativo (Alt text) es una descripción de la imagen que se utiliza cuando la imagen no se carga o para personas con discapacidad visual que utilizan lectores de pantalla. Por otro lado, el título (Title), es un texto que se muestra como información emergente al pasar el cursor sobre la imagen.
 - En los Tooltip tampoco se pueden colocar cursivas ni negritas.
 
-## Diapositiva 99: Pie de imagen
+## Diapositiva 101: Pie de imagen
 
 - En los dispositivos móviles los Pie de Imagen muy largos aumentan el scroll, por lo que, se sugiere generar un enlace corto con la ayuda de algún software creado para este fin.
 - Y se debe colocar la clase “text-break” para evitar desbordamiento de la caja de texto.
 - _[imagen]_
 
-## Diapositiva 100: Integración de Vídeos (incrustados desde YouTube)
+## Diapositiva 102: Integración de Vídeos (incrustados desde YouTube)
 
 - Por cuestiones de economía de espacio en los servidores de las plataformas los materiales en Video se subirán al canal oficial del SUAyED FacMed: http://www.youtube.com/@suayedfacmed
 - La producción puede ser paralela a la integración de la unidad de la asignatura y se colocará un video de muestra (este ejemplo), durante el tiempo que se integra, válida por parte de Diseño Instruccional y se sube el video a la plataforma de streaming oficial en su categoría correspondiente.
 - _[imagen]_
 
-## Diapositiva 101: Integración de Vídeos (incrustados desde YouTube)
+## Diapositiva 103: Integración de Vídeos (incrustados desde YouTube)
 
 - Para realizar la incrustación se utiliza la siguiente Línea:
 - _[imagen]_
 
-## Diapositiva 102: Integración de Vídeos (incrustados desde YouTube)
+## Diapositiva 104: Integración de Vídeos (incrustados desde YouTube)
 
 - Dentro del guión se colocará la instrucción y los datos para la descripción del Video en el siguiente orden:
 - Video de la Asignatura (Nombre de la Asignatura)

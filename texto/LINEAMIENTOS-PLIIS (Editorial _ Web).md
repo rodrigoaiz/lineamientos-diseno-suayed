@@ -499,12 +499,12 @@ Extraído de `LINEAMIENTOS-PLIIS (Editorial _ Web).pptx`. No editar: se regenera
 
 ## Diapositiva 48
 
-- _[imagen]_
 - Fuentes de información en la Introducción del Encuadre o Unidad
-- Cuando en la introducción hay fuentes de información van debajo con su formato correspondiente.
+- Cuando en la introducción hay fuentes de información se colocan en un bloque antes de la pleca de panorama o secuencia de estudio con su formato correspondiente.
 - Se usará esta jerarquía cuando se esté integrando el Plan de trabajo.
 - Titulo1 (20 px, #181728) (Fuentes de información)
 - ≫ Titulo4 (18.4 px, #1e6462) (Bibliografía y documentoo sitio electrónico)
+- Nota: Los enlaces colocados dentro esta sección se mantendrán activos.
 - _[imagen]_
 
 ## Diapositiva 49

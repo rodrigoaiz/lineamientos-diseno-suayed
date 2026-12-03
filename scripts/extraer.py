@@ -7,6 +7,7 @@
 Uso: uv run scripts/extraer.py
 Los .md permiten ver en git qué texto cambió entre versiones y que una IA lea los lineamientos.
 """
+import unicodedata
 from pathlib import Path
 
 import docx
@@ -16,6 +17,11 @@ from pptx.enum.shapes import MSO_SHAPE_TYPE
 RAIZ = Path(__file__).resolve().parent.parent
 SALIDA = RAIZ / "texto"
 EXCLUIR = {"Anteriores", "texto", ".git"}
+
+
+def nfc(s: str) -> str:
+    """macOS guarda acentos en NFC o NFD según de dónde vino el archivo; fijamos NFC."""
+    return unicodedata.normalize("NFC", s)
 
 
 def limpiar(t: str) -> str:
@@ -98,14 +104,15 @@ def main():
         rel = ruta.relative_to(RAIZ)
         if rel.parts[0] in EXCLUIR or ruta.name.startswith("~$") or ruta.suffix not in (".pptx", ".docx"):
             continue
-        destino = SALIDA / (ruta.stem + ".md")
-        esperados.add(destino)
-        texto = (pptx_md if ruta.suffix == ".pptx" else docx_md)(ruta).rstrip() + "\n"
+        destino = SALIDA / (nfc(ruta.stem) + ".md")
+        esperados.add(destino.name)
+        texto = nfc((pptx_md if ruta.suffix == ".pptx" else docx_md)(ruta).rstrip()) + "\n"
         destino.write_text(texto, encoding="utf-8")
         print(f"{rel} → {destino.relative_to(RAIZ)}")
-    for viejo in set(SALIDA.glob("*.md")) - esperados:  # archivos fuente que ya no existen
-        viejo.unlink()
-        print(f"eliminado {viejo.relative_to(RAIZ)}")
+    for viejo in SALIDA.glob("*.md"):
+        if nfc(viejo.name) not in esperados:  # su archivo fuente ya no existe
+            viejo.unlink()
+            print(f"eliminado {viejo.relative_to(RAIZ)}")
 
 
 if __name__ == "__main__":

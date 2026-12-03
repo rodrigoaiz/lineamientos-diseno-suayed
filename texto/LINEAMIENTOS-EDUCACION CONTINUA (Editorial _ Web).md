@@ -419,10 +419,10 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 
 - _[imagen]_
 - Fuentes de información en la Introducción del Encuadre o Unidad
-- Cuando en la introducción hay fuentes de información van debajo con su formato correspondiente.
+- Cuando en la introducción hay fuentes de información se colocan en un bloque antes de la pleca de panorama o secuencia de estudio con su formato correspondiente.
 - Se usará esta jerarquía cuando se esté integrando el Plan de trabajo.
-- Titulo1 (Arial Bold, 15pts, #1a374d) (Fuentes de información)
-- ≫ Titulo4 (Arial, 13pts, con viñeta #356eb5) (Bibliografía y documentoo sitio electrónico)
+- Titulo1 (Bold, 20px, #1a374d) (Fuentes de información)
+- ≫ Titulo4 (18.4px, con viñeta #356eb5) (Bibliografía y documentoo sitio electrónico)
 - Nota: Los enlaces colocados dentro esta sección se mantendrán activos.
 - _[imagen]_
 
@@ -518,11 +518,22 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 
 ## Diapositiva 49
 
+- _[imagen]_
+- Recurso de Moodle tipoDocumento Página HTML
+- Las fuentes de información van hasta el final del contenido como se indica en los guiones con su formato correspondiente.
+- Se usará la siguiente jerarquía:
+- Titulo1 (Bold, 20px, #1a374d) (Fuentes de información)
+- ≫ Titulo4 (18.4px, con viñeta #356eb5) (Bibliografía y documentoo sitio electrónico)
+- Nota: Los enlaces colocados dentro esta sección se mantendrán activos.
+- _[imagen]_
+
+## Diapositiva 50
+
 - Para el texto resaltado en plataforma se recomienda usar un máximo de 5 de manera consecutiva, los hay en azul y dorado.
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 50
+## Diapositiva 51
 
 - _[imagen]_
 - Excepciones de título principal en Moodle
@@ -534,7 +545,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - Nota. Lo que está en amarillo no se puede modificar el formato.
 
-## Diapositiva 51: Recursos HTML (CRM) permitidos en Documento Página HTML
+## Diapositiva 52: Recursos HTML (CRM) permitidos en Documento Página HTML
 
 - _[imagen]_
 - _[imagen]_
@@ -554,13 +565,13 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - Tríptico
 - Los recursos listados están adaptados a la plantilla del documento y son responsivos con sus limitantes mencionadas más adelante.
 
-## Diapositiva 52: Recursos interactivos del CRM
+## Diapositiva 53: Recursos interactivos del CRM
 
 - Inclusión de recursos
 - Los recursos a utilizar se descargarán del sitio: https://crm.cuaed.unam.mx/
 - _[imagen]_
 
-## Diapositiva 53: Recursos integrados dentro de la plantilla
+## Diapositiva 54: Recursos integrados dentro de la plantilla
 
 - _[imagen]_
 - Hojas de estilos y ubicación de los recursos dentro de la plantilla HTML
@@ -569,7 +580,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - Nota: no aparecerán todos los recursos, sólo los que se piden de manera frecuente o presentan problemas en móviles.
 
-## Diapositiva 54: Uso de imágenes para contenido
+## Diapositiva 55: Uso de imágenes para contenido
 
 - _[imagen]_
 - Las imágenes a utilizar deberán cumplir ciertos criterios para su uso dentro de la UApA.
@@ -579,7 +590,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - Cuando se ocupe inteligencia artificial para la creación de imágenes, poner el sitio donde fue generada y el prompt utilizado en los editables.
 - _[imagen]_
 
-## Diapositiva 55: Recursos interactivo hot spot
+## Diapositiva 56: Recursos interactivo hot spot
 
 - _[imagen]_
 - Edición de los puntos de referencia.
@@ -589,7 +600,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 56
+## Diapositiva 57
 
 - Descripción: Hot spot RC06
 - _[imagen]_
@@ -603,7 +614,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 57
+## Diapositiva 58
 
 - Fichero de conceptos
 - _[imagen]_
@@ -612,7 +623,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 58
+## Diapositiva 59
 
 - Línea de tiempo
 - _[imagen]_
@@ -621,13 +632,13 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 59
+## Diapositiva 60
 
 - Nota: Estas recomendaciones tienen que ver con la presentación de contenido en dispositivos móviles.
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 60
+## Diapositiva 61
 
 - _[imagen]_
 - Tarjeta giratoria RC17-24
@@ -636,14 +647,14 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - Para la parte trasera los caracteres recomendados serán de 150-160 con espacios
 - _[imagen]_
 
-## Diapositiva 61
+## Diapositiva 62
 
 - _[imagen]_
 - Tarjeta giratoria RC17-24
 - Si se rebasan los caracteres el recurso se romperá mostrando el texto desbordado, siendo más notorio en versiones móviles.
 - _[imagen]_
 
-## Diapositiva 62
+## Diapositiva 63
 
 - Tríptico RC10-24
 - Se mostrarán contenidos, en portada y en la parte interna, dividida en tres, este tipo de recurso NO PERMITE el uso de imágenes, si se visualiza en móviles el recurso tomará un tamaño menor, siendo muy complicado darle scroll al texto. Se recomienda información corta y concisa.
@@ -651,14 +662,14 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 63
+## Diapositiva 64
 
 - Tríptico RC10-24
 - Versión móvil
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 64
+## Diapositiva 65
 
 - Actividades y Autoevaluaciones
 - _[imagen]_
@@ -669,7 +680,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 65
+## Diapositiva 66
 
 - Actividades y Autoevaluaciones
 - _[imagen]_
@@ -678,7 +689,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 66
+## Diapositiva 67
 
 - Actividades y Autoevaluaciones
 - _[imagen]_
@@ -686,7 +697,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - Llevan por nombre listaReactivos.js y configRecurso.js
 - _[imagen]_
 
-## Diapositiva 67
+## Diapositiva 68
 
 - Falso-verdadero RA08-24
 - _[imagen]_
@@ -695,7 +706,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - A: define si es false o true (falso-verdadero)
 - F: respuestas, la primera de arriba-abajo siempre será la correcta, independiente si la opción es falso o verdadero
 
-## Diapositiva 68
+## Diapositiva 69
 
 - Falso-verdadero RA08-24
 - _[imagen]_
@@ -707,7 +718,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - var mezclarPreguntas define si se muestran de manera aleatoria con valores true y false.
 - var encabezados define las palabras que estarán de encabezado, se pueden cambiar por “Sí” o “No”.
 
-## Diapositiva 69
+## Diapositiva 70
 
 - Opción múltiple RA07-23
 - listaReactivos.js
@@ -717,7 +728,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - En caso de no tener respuestas, se pondrá en las opciones Correcto / Incorrecto, o se dejará vacío el espacio entre las comillas “”.
 - _[imagen]_
 
-## Diapositiva 70
+## Diapositiva 71
 
 - Falso-verdadero RA08-24
 - _[imagen]_
@@ -728,7 +739,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - var reactivosMostrar define la cantidad de reactivos que se mostrarán, aunque estos rebasen la cantidad, es decir de 20 preguntas solo muestra 10 etc.
 - var mezclarPreguntas define si se muestran de manera aleatoria con valores true y false.
 
-## Diapositiva 71
+## Diapositiva 72
 
 - Falso-verdadero RA08-24
 - _[imagen]_
@@ -738,7 +749,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - var mostrarRetroFinal true: muestra retro por aciertos; false: no muestra retro
 - var textoRetroGeneral texto independiente de calificación; no importando la calificación se puede poner un texto extra, '' para dejar en blanco.
 
-## Diapositiva 72
+## Diapositiva 73
 
 - Opción múltiple RA07-23
 - _[imagen]_
@@ -747,7 +758,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - false: oculta *.
 - _[imagen]_
 
-## Diapositiva 73
+## Diapositiva 74
 
 - Opción múltiple RA07-23
 - var califXaciertos true: se evalúa por número de aciertos; false: se evalúa sobre 10
@@ -755,7 +766,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - Sección: Preguntas frecuentes
 - _[imagen]_
 
-## Diapositiva 74
+## Diapositiva 75
 
 - _[imagen]_
 - Recursos NO RECOMENDADOS para visualización responsiva
@@ -766,7 +777,7 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 75
+## Diapositiva 76
 
 - _[imagen]_
 - Recursos NO RECOMENDADOS para visualización responsiva
@@ -779,25 +790,25 @@ Extraído de `LINEAMIENTOS-EDUCACION CONTINUA (Editorial _ Web).pptx`. No editar
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 76: Pie de Imagen
+## Diapositiva 77: Pie de Imagen
 
 - En los dispositivos móviles los Pie de Imagen muy largos aumentan el scroll, por lo que, se sugiere generar un enlace corto con la ayuda de algún software creado para este fin.
 - Los pies de imagen se incluyen en un sólo color de texto.
 - _[imagen]_
 - _[imagen]_
 
-## Diapositiva 77: Integración de Vídeos (incrustados desde YouTube)
+## Diapositiva 78: Integración de Vídeos (incrustados desde YouTube)
 
 - Por cuestiones de economía de espacio en los servidores de las plataformas los materiales en Video se subirán al canal oficial del SUAyED FacMed: http://www.youtube.com/@suayedfacmed
 - La producción puede ser paralela a la integración de la unidad de la asignatura y se colocará un video de muestra (este ejemplo), durante el tiempo que se integra, válida por parte de Diseño Instruccional y se sube el video a la plataforma de streaming oficial en su categoría correspondiente.
 - _[imagen]_
 
-## Diapositiva 78: Integración de Vídeos (incrustados desde YouTube)
+## Diapositiva 79: Integración de Vídeos (incrustados desde YouTube)
 
 - Para realizar la incrustación se utiliza la siguiente Línea:
 - _[imagen]_
 
-## Diapositiva 79: Integración de Vídeos (incrustados desde YouTube)
+## Diapositiva 80: Integración de Vídeos (incrustados desde YouTube)
 
 - Dentro del guión se colocará la instrucción y los datos para la descripción del Video en el siguiente orden:
 - Asignaturas
